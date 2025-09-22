@@ -1,29 +1,134 @@
+/* Styles généraux de l'application */
 .App {
-  font-family: sans-serif;
-  text-align: center;
+  font-family: 'Arial', sans-serif;
+  max-width: 1200px;
+  margin: 40px auto;
   padding: 20px;
+  background-color: #f0f2f5;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
 }
 
+.main-title {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 2em;
+}
+
+/* Formulaire d'ajout de tâche */
+.add-task-form {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  gap: 10px;
+}
+
+.add-task-form input[type="text"] {
+  flex-grow: 1;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1em;
+}
+
+.add-task-form button {
+  padding: 12px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 1em;
+}
+
+.add-task-form button:hover {
+  background-color: #0056b3;
+}
+
+/* Conteneur des tableaux de tâches */
+.task-boards-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Styles pour chaque colonne */
+.task-board {
+  background-color: #e9ecef;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.task-board h2 {
+  font-size: 1.5em;
+  color: #555;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+/* Liste des tâches */
 .todo-list {
   list-style: none;
   padding: 0;
+  text-align: left;
 }
 
-.todo-list li {
+.task-item {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 10px;
-  margin: 10px 0;
-  border: 1px solid #ccc;
+  flex-direction: column;
+  padding: 15px;
+  margin-bottom: 10px;
+  background-color: #fff;
   border-radius: 5px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
 }
 
-.todo-list li span {
+.task-item span {
+  font-size: 1em;
+  color: #333;
+  margin-bottom: 10px;
   cursor: pointer;
 }
 
-.completed span {
+.completed-item {
+  opacity: 0.6;
+}
+
+.completed-item span {
   text-decoration: line-through;
-  color: gray;
+  color: #888;
+}
+
+/* Boutons d'action */
+.actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.actions button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 0.9em;
+}
+
+.actions button:hover {
+  opacity: 0.8;
+}
+
+.status-btn {
+  background-color: #17a2b8;
+  color: white;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
 }
